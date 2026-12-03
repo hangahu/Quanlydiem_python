@@ -1,0 +1,7 @@
+BAO CAO THONG KE DIEM SINH VIEN
+================================
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 8.75
+Sinh vien dat ket qua cao nhat:
+SV03 - Le Chi
+SV05 - Hoang Nam
